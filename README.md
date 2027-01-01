@@ -49,8 +49,6 @@
   <a href="https://www.linkedin.com/in/na-ja-matsu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://www.wantedly.com/id/najah_matsu"><img src="https://img.shields.io/badge/Wantedly-21BDDB?style=for-the-badge&logo=wantedly&logoColor=white" alt="Wantedly" /></a>
   <a href="https://x.com/na_ja_matsu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.instagram.com/na_ja_matsu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discordapp.com/users/973294014268862514"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-</p>
+  <a href="https://www.instagram.com/na_ja_matsu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a></p>
 
 <h2 align="center">💻 Check Out My Repos ⬇️</h2>
