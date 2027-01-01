@@ -1,96 +1,66 @@
-<h2 align="left">Hi 👋! My name is Najah and I'm a Software Engineer, from Japan</h2>
+<h1 align="center">Hi 👋 I'm Najah</h1>
 
-###
+<p align="center">
+  <img width="280" src="https://github.com/user-attachments/assets/cfc38987-2587-4272-8da6-e743e64b2808" alt="Illustration of Najah holding a cat" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Najah7&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=Najah7&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-<!--   <img src="https://github-readme-stats.shion.dev/api/top-langs?username=Najah7&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  /> -->
-</div>
+<h2 align="center">👨‍💻 Whoami</h2>
 
-###
+<p align="center">
+  <samp>
+    Full-stack engineer in Japan, aiming to be an SRE.<br>
+    My strength is cloud infrastructure on AWS.
+  </samp>
+</p>
 
+<p align="center">
+  <samp>
+    SREを目指しているフルスタックエンジニアです。<br>
+    AWSを中心としたクラウドインフラが強みです。
+  </samp>
+</p>
 
-<img align="right" height="300" src="https://github.com/user-attachments/assets/cfc38987-2587-4272-8da6-e743e64b2808"  />
+<hr>
 
+<h2 align="center">🐍 Activities</h2>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Najah7/Najah7/output/snake.svg" alt="Snake animation of my GitHub contributions" />
+</p>
 
-###
+<hr>
 
-## Experienced Languages
+<h2 align="center">🔭 Tools of Trade</h2>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/php/777BB4" height="30" alt="php logo"  />
-  <img width="12" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,githubactions,linux" height="44" alt="AWS, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, Linux" />
+  <img src="assets/splunk.svg" height="44" alt="Splunk" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,react,nextjs,py,django,postgres,mysql" height="44" alt="Go, TypeScript, React, Next.js, Python, Django, PostgreSQL, MySQL" />
+</p>
 
-## Experienced Framework
+<hr>
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=laravel" height="30" alt="laravel logo"  />
-  <img width="12" />
-</div>
+<h2 align="center">💬 My Blog Articles</h2>
 
-## Others
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nginx" height="30" alt="nginx logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="30" alt="githubactions logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="30" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="30" alt="amazonwebservices logo"  />
-</div>
+<p align="center">
+  <a href="https://zenn.dev/najah"><img src="https://img.shields.io/badge/Zenn-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white" alt="Zenn" /></a>
+  <a href="https://qiita.com/na_ja_matsu"><img src="https://img.shields.io/badge/Qiita-55C500?style=for-the-badge&logo=qiita&logoColor=white" alt="Qiita" /></a>
+</p>
 
-###
+<hr>
 
-<div align="left">
-  <a href='https://twitter.com/na_ja_matsu'>
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>
-  <a href='https://www.instagram.com/na_ja_matsu/'>
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href='https://discordapp.com/users/973294014268862514'>
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-<!--   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  /> -->
-</div>
+<h2 align="center">📫 Reach me on</h2>
 
-###
+<p align="center">
+  <a href="https://www.linkedin.com/in/na-ja-matsu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.wantedly.com/id/najah_matsu"><img src="https://img.shields.io/badge/Wantedly-21BDDB?style=for-the-badge&logo=wantedly&logoColor=white" alt="Wantedly" /></a>
+  <a href="https://x.com/na_ja_matsu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/na_ja_matsu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://discordapp.com/users/973294014268862514"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
 
-<br clear="both">
+<hr>
 
-<img src="https://raw.githubusercontent.com/Najah7/Najah7/output/snake.svg" alt="Snake animation" />
-
-###
+<h2 align="center">💻 Check Out My Repos ⬇️</h2>
