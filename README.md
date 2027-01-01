@@ -8,15 +8,17 @@
 
 <p align="center">
   <samp>
-    Full-stack engineer in Japan, aiming to be an SRE.<br>
-    My strength is cloud infrastructure on AWS.
+    A full-stack engineer with a strong focus on cloud infrastructure.<br>
+    I build, deploy and operate web services on the cloud, from frontend to infrastructure,<br>
+    and I'm on my way to becoming an SRE who keeps them reliable and scalable.
   </samp>
 </p>
 
 <p align="center">
   <samp>
-    SREを目指しているフルスタックエンジニアです。<br>
-    AWSを中心としたクラウドインフラが強みです。
+    クラウドインフラを強みとするフルスタックエンジニアです。<br>
+    フロントエンドからインフラまで<br>Webサービスの開発・デプロイ・運用に取り組み、<br>
+    信頼性と拡張性を支えるSREを目指しています。
   </samp>
 </p>
 
